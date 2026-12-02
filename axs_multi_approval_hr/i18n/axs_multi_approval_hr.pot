@@ -1,0 +1,551 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_multi_approval_hr
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 10:01+0000\n"
+"PO-Revision-Date: 2026-12-02 10:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "%(delegate)s for %(user)s"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "%s of them"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_loan
+msgid "A loan repaid over a period. Attach the signed agreement."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "Already approved at the level %s."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_salary_advance
+msgid "An advance on next salary, repaid through payroll."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.actions.act_window,name:axs_multi_approval_hr.action_approval_request_analysis
+#: model:ir.ui.menu,name:axs_multi_approval_hr.menu_approval_analysis
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_request_graph
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_request_pivot
+msgid "Approval Analysis"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_axs_approval_level
+msgid "Approval Level"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request__path_html
+msgid "Approval Path"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_axs_approval_request
+msgid "Approval Request"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_hr_employee__axs_approval_count
+msgid "Approval Requests"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/hr_employee.py:0
+msgid "Approval Requests of %s"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_axs_approval_type
+msgid "Approval Type"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_axs_approval_request_line
+msgid "Approval of a Request"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_request_form_hr
+msgid "Approval path if submitted now"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_employee_form_approvals
+msgid "Approvals"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__approver_kind
+msgid "Approvers"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,help:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__hr_user_ids
+msgid ""
+"Asked at the Human resources levels. Leave empty to ask the Employees "
+"officers."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,help:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__fallback_user_id
+msgid "Asked when an employee has no manager or no department manager."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_business_trip
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__business_trip
+msgid "Business Trip"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request__can_choose_employee
+msgid "Can Choose Employee"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_hr_template_wizard
+msgid "Cancel"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/wizard/approval_hr_template.py:0
+msgid "Choose at least one request type."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_level.py:0
+msgid "Choose the department of the level \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_level.py:0
+msgid "Choose the job position of the level \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__code
+msgid "Code"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_training
+msgid "Courses, certifications and conferences."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_axs_approval_hr_template_wizard
+msgid "Create HR Request Types"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_hr_template_wizard
+msgid "Create Request Types"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_hr_template_wizard
+msgid ""
+"Creates ready-to-use approval types for employees. Each one asks the line manager, the department\n"
+"                    manager and human resources as relevant; everything can be changed afterwards."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__department_id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request__department_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_request_search_hr
+msgid "Department"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__description
+msgid "Description"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request_line__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_type__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_hr_employee__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_hr_employee
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request__employee_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_request_search_hr
+msgid "Employee"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_loan
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__loan
+msgid "Employee Loan"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,help:axs_multi_approval_hr.field_axs_approval_request__employee_id
+msgid ""
+"Employee the request is for. Managers, coaches and departments are taken "
+"from this employee."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.module.module,description:base.module_axs_multi_approval_hr
+msgid ""
+"Employee-based approvers with fallback users, manager of manager and manager"
+" chains, upper department, department and job position approvers, requests "
+"made for an employee, approval path preview, repeated approver skip, team "
+"requests, analysis and nine HR request templates."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_level__approver_kind__job
+msgid "Employees in a job position"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_certificate
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__certificate
+msgid "Employment Certificate"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_equipment
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__equipment
+msgid "Equipment"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__fallback_user_id
+msgid "Fallback Approver"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model,name:axs_multi_approval_hr.model_axs_approval_hr_template
+msgid "HR Request Template"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.actions.act_window,name:axs_multi_approval_hr.action_approval_hr_template_wizard
+#: model:ir.ui.menu,name:axs_multi_approval_hr.menu_approval_hr_templates
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_hr_template_wizard
+msgid "HR Request Templates"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/wizard/approval_hr_template.py:0
+msgid "HR Request Types"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.module.module,summary:base.module_axs_multi_approval_hr
+msgid ""
+"HR extension of Multi-Level Approvals Pro: approvals by line manager, coach,"
+" department and manager chain with fallback users, requests for employees, "
+"team view, HR request templates and analysis."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__chain_depth
+msgid "Hierarchy Levels"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_overtime
+msgid "Hours worked beyond the schedule, for a given day."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__hr_user_ids
+msgid "Human Resources Approvers"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request__id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_request_line__id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_type__id
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_hr_employee__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__job_id
+msgid "Job Position"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_equipment
+msgid "Laptops, phones, tools and furniture."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "Level"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_level__approver_kind__department_of
+msgid "Manager of a chosen department"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_level__approver_kind__upper_department
+msgid "Manager of the parent department"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_level__approver_kind__manager_2
+msgid "Manager's manager"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_level__approver_kind__manager_chain
+msgid "Managers up the hierarchy"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_type_form_hr
+msgid ""
+"Managers, coaches and departments come from the employee of the request. When one is missing, the\n"
+"                    users of the level are asked instead."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.module.module,shortdesc:base.module_axs_multi_approval_hr
+msgid ""
+"Multi-Level Approvals Pro: HR | Manager Chains, Team Approvals, HR Request "
+"Templates"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.actions.act_window,name:axs_multi_approval_hr.action_approval_request_team
+#: model:ir.ui.menu,name:axs_multi_approval_hr.menu_approval_team
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_request_search_hr
+msgid "My Team"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "No approver found"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "No level applies: the request will be approved when submitted."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.actions.act_window,help:axs_multi_approval_hr.action_approval_request_team
+msgid "No request from your team"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_resignation
+msgid "Notice of resignation with the last working day."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,help:axs_multi_approval_hr.field_axs_approval_level__chain_depth
+msgid ""
+"Number of managers asked up the hierarchy, starting with the line manager."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.constraint,message:axs_multi_approval_hr.constraint_axs_approval_hr_template_code_unique
+msgid "One template per code."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid ""
+"Only HR officers and approval administrators can make requests for other "
+"employees."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "Only draft requests can be changed."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_overtime
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__overtime
+msgid "Overtime"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_remote_work
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__remote_work
+msgid "Remote Work"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.ui.menu,name:axs_multi_approval_hr.menu_approval_reporting
+msgid "Reporting"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__template_ids
+msgid "Request Types"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.actions.act_window,help:axs_multi_approval_hr.action_approval_request_team
+msgid ""
+"Requests of the employees you manage, directly or as department manager, "
+"appear here."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_resignation
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__resignation
+msgid "Resignation"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_salary_advance
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__salary_advance
+msgid "Salary Advance"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_certificate
+msgid "Salary certificate, experience letter or no objection letter."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_hr_template_wizard__skip_repeated
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_type__skip_repeated
+msgid "Skip Repeated Approvers"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,name:axs_multi_approval_hr.hr_template_training
+#: model:ir.model.fields.selection,name:axs_multi_approval_hr.selection__axs_approval_hr_template__code__training
+msgid "Training"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_business_trip
+msgid "Travel for customers, partners, events or other sites."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval_hr.view_approval_type_form_hr
+msgid "Users / Fallback"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,field_description:axs_multi_approval_hr.field_axs_approval_level__uses_fallback
+msgid "Uses Fallback"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:ir.model.fields,help:axs_multi_approval_hr.field_axs_approval_type__skip_repeated
+msgid ""
+"When someone already approved an earlier level of the same request, their "
+"approval counts again at the next levels, without asking them twice."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/models/approval_request.py:0
+msgid "Who Must Approve"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#: model:axs.approval.hr.template,description:axs_multi_approval_hr.hr_template_remote_work
+msgid "Working from home or another place for a period."
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/wizard/approval_hr_template.py:0
+msgid "description"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/wizard/approval_hr_template.py:0
+msgid "id"
+msgstr ""
+
+#. module: axs_multi_approval_hr
+#. odoo-python
+#: code:addons/axs_multi_approval_hr/wizard/approval_hr_template.py:0
+msgid "name"
+msgstr ""

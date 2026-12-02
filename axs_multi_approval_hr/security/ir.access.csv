@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+access_hr_template_user,hr template user,axs.approval.hr.template,axs_multi_approval.group_approval_user,r,
+access_hr_template_manager,hr template manager,axs.approval.hr.template,axs_multi_approval.group_approval_manager,crud,
+access_hr_template_wizard_manager,hr template wizard,axs.approval.hr.template.wizard,axs_multi_approval.group_approval_manager,crud,
+rule_approval_request_team,Approval requests: requests of my team,axs.approval.request,axs_multi_approval.group_approval_user,r,"['|', ('employee_id.parent_id.user_id', '=', user.id), ('employee_id.department_id.manager_id.user_id', '=', user.id)]"
+rule_approval_request_hr,Approval requests: all for employees officers,axs.approval.request,hr.group_hr_user,r,"[('employee_id', '!=', False)]"

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- approval types: HR approvers of the levels -->
+    <record id="view_approval_type_form_hr" model="ir.ui.view">
+        <field name="name">axs.approval.type.form.hr</field>
+        <field name="model">axs.approval.type</field>
+        <field name="inherit_id" ref="axs_multi_approval.view_approval_type_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='level_ids']//field[@name='user_ids']" position="attributes">
+                <attribute name="invisible">approver_kind != 'users' and not uses_fallback</attribute>
+                <attribute name="string">Users / Fallback</attribute>
+            </xpath>
+            <xpath expr="//field[@name='level_ids']//field[@name='group_id']" position="after">
+                <field name="uses_fallback" column_invisible="True"/>
+                <field name="chain_depth" invisible="approver_kind != 'manager_chain'"/>
+                <field name="department_id" invisible="approver_kind != 'department_of'" options="{'no_create': True}"/>
+                <field name="job_id" invisible="approver_kind != 'job'" options="{'no_create': True}"/>
+            </xpath>
+            <xpath expr="//page[@name='levels']/p" position="after">
+                <p class="text-muted">
+                    Managers, coaches and departments come from the employee of the request. When one is missing, the
+                    users of the level are asked instead.
+                </p>
+            </xpath>
+            <xpath expr="//field[@name='requester_can_approve']" position="after">
+                <field name="skip_repeated"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- requests: employee, department, approval path -->
+    <record id="view_approval_request_form_hr" model="ir.ui.view">
+        <field name="name">axs.approval.request.form.hr</field>
+        <field name="model">axs.approval.request</field>
+        <field name="inherit_id" ref="axs_multi_approval.view_approval_request_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='type_id']/../field[@name='user_id']" position="after">
+                <field name="can_choose_employee" invisible="1"/>
+                <field name="employee_id" widget="many2one_avatar_employee" options="{'no_create': True}"
+                       readonly="not can_choose_employee or state != 'draft'"/>
+                <field name="department_id" invisible="not department_id"/>
+            </xpath>
+            <xpath expr="//field[@name='line_ids']" position="before">
+                <div invisible="state != 'draft'" class="mb-3">
+                    <div class="fw-bold mb-2">Approval path if submitted now</div>
+                    <field name="path_html" nolabel="1" readonly="1"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_approval_request_list_hr" model="ir.ui.view">
+        <field name="name">axs.approval.request.list.hr</field>
+        <field name="model">axs.approval.request</field>
+        <field name="inherit_id" ref="axs_multi_approval.view_approval_request_list"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="employee_id" optional="show"/>
+                <field name="department_id" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_approval_request_search_hr" model="ir.ui.view">
+        <field name="name">axs.approval.request.search.hr</field>
+        <field name="model">axs.approval.request</field>
+        <field name="inherit_id" ref="axs_multi_approval.view_approval_request_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="employee_id"/>
+                <field name="department_id"/>
+            </xpath>
+            <xpath expr="//filter[@name='my_requests']" position="after">
+                <filter name="my_team" string="My Team"
+                        domain="['|', ('employee_id.parent_id.user_id', '=', uid), ('employee_id.department_id.manager_id.user_id', '=', uid)]"/>
+            </xpath>
+            <xpath expr="//filter[@name='group_user']" position="after">
+                <filter name="group_department" string="Department" context="{'group_by': 'department_id'}"/>
+                <filter name="group_employee" string="Employee" context="{'group_by': 'employee_id'}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_approval_request_pivot" model="ir.ui.view">
+        <field name="name">axs.approval.request.pivot</field>
+        <field name="model">axs.approval.request</field>
+        <field name="arch" type="xml">
+            <pivot string="Approval Analysis" sample="1">
+                <field name="department_id" type="row"/>
+                <field name="type_id" type="col"/>
+                <field name="amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_approval_request_graph" model="ir.ui.view">
+        <field name="name">axs.approval.request.graph</field>
+        <field name="model">axs.approval.request</field>
+        <field name="arch" type="xml">
+            <graph string="Approval Analysis" type="bar" stacked="1" sample="1">
+                <field name="department_id"/>
+                <field name="type_id"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="action_approval_request_team" model="ir.actions.act_window">
+        <field name="name">My Team</field>
+        <field name="res_model">axs.approval.request</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_my_team': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No request from your team</p>
+            <p>Requests of the employees you manage, directly or as department manager, appear here.</p>
+        </field>
+    </record>
+
+    <record id="action_approval_request_analysis" model="ir.actions.act_window">
+        <field name="name">Approval Analysis</field>
+        <field name="res_model">axs.approval.request</field>
+        <field name="view_mode">pivot,graph,list,form</field>
+        <field name="context">{'search_default_submitted': 1}</field>
+    </record>
+
+    <!-- employees: their approval requests -->
+    <record id="view_employee_form_approvals" model="ir.ui.view">
+        <field name="name">hr.employee.form.axs.approvals</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_axs_approval_requests" type="object" class="oe_stat_button" icon="fa-check-square-o"
+                        groups="axs_multi_approval.group_approval_user">
+                    <field name="axs_approval_count" widget="statinfo" string="Approvals"/>
+                </button>
+            </xpath>
+        </field>
+    </record>
+</odoo>
