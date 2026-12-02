@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="hr_template_salary_advance" model="axs.approval.hr.template">
+            <field name="code">salary_advance</field>
+            <field name="name">Salary Advance</field>
+            <field name="description">An advance on next salary, repaid through payroll.</field>
+            <field name="sequence">1</field>
+        </record>
+        <record id="hr_template_loan" model="axs.approval.hr.template">
+            <field name="code">loan</field>
+            <field name="name">Employee Loan</field>
+            <field name="description">A loan repaid over a period. Attach the signed agreement.</field>
+            <field name="sequence">2</field>
+        </record>
+        <record id="hr_template_overtime" model="axs.approval.hr.template">
+            <field name="code">overtime</field>
+            <field name="name">Overtime</field>
+            <field name="description">Hours worked beyond the schedule, for a given day.</field>
+            <field name="sequence">3</field>
+        </record>
+        <record id="hr_template_business_trip" model="axs.approval.hr.template">
+            <field name="code">business_trip</field>
+            <field name="name">Business Trip</field>
+            <field name="description">Travel for customers, partners, events or other sites.</field>
+            <field name="sequence">4</field>
+        </record>
+        <record id="hr_template_training" model="axs.approval.hr.template">
+            <field name="code">training</field>
+            <field name="name">Training</field>
+            <field name="description">Courses, certifications and conferences.</field>
+            <field name="sequence">5</field>
+        </record>
+        <record id="hr_template_remote_work" model="axs.approval.hr.template">
+            <field name="code">remote_work</field>
+            <field name="name">Remote Work</field>
+            <field name="description">Working from home or another place for a period.</field>
+            <field name="sequence">6</field>
+        </record>
+        <record id="hr_template_resignation" model="axs.approval.hr.template">
+            <field name="code">resignation</field>
+            <field name="name">Resignation</field>
+            <field name="description">Notice of resignation with the last working day.</field>
+            <field name="sequence">7</field>
+        </record>
+        <record id="hr_template_certificate" model="axs.approval.hr.template">
+            <field name="code">certificate</field>
+            <field name="name">Employment Certificate</field>
+            <field name="description">Salary certificate, experience letter or no objection letter.</field>
+            <field name="sequence">8</field>
+        </record>
+        <record id="hr_template_equipment" model="axs.approval.hr.template">
+            <field name="code">equipment</field>
+            <field name="name">Equipment</field>
+            <field name="description">Laptops, phones, tools and furniture.</field>
+            <field name="sequence">9</field>
+        </record>
+    </data>
+</odoo>

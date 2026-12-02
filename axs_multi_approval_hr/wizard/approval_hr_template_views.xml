@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_approval_hr_template_wizard" model="ir.ui.view">
+        <field name="name">axs.approval.hr.template.wizard.form</field>
+        <field name="model">axs.approval.hr.template.wizard</field>
+        <field name="arch" type="xml">
+            <form string="HR Request Templates">
+                <p class="text-muted">
+                    Creates ready-to-use approval types for employees. Each one asks the line manager, the department
+                    manager and human resources as relevant; everything can be changed afterwards.
+                </p>
+                <group>
+                    <field name="template_ids" widget="many2many_checkboxes"/>
+                </group>
+                <group>
+                    <group>
+                        <field name="hr_user_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                        <field name="fallback_user_id" options="{'no_create': True}"/>
+                    </group>
+                    <group>
+                        <field name="skip_repeated"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_create" type="object" string="Create Request Types" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_approval_hr_template_wizard" model="ir.actions.act_window">
+        <field name="name">HR Request Templates</field>
+        <field name="res_model">axs.approval.hr.template.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

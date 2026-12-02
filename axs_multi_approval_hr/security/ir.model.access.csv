@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hr_template_user,hr template user,model_axs_approval_hr_template,axs_multi_approval.group_approval_user,1,0,0,0
+access_hr_template_manager,hr template manager,model_axs_approval_hr_template,axs_multi_approval.group_approval_manager,1,1,1,1
+access_hr_template_wizard_manager,hr template wizard,model_axs_approval_hr_template_wizard,axs_multi_approval.group_approval_manager,1,1,1,1
