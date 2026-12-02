@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_approval_team" name="My Team" parent="axs_multi_approval.menu_approval_requests"
+              action="action_approval_request_team" sequence="4"/>
+    <menuitem id="menu_approval_reporting" name="Reporting" parent="axs_multi_approval.menu_approval_root" sequence="80"
+              groups="axs_multi_approval.group_approval_manager,hr.group_hr_user"/>
+    <menuitem id="menu_approval_analysis" name="Approval Analysis" parent="menu_approval_reporting"
+              action="action_approval_request_analysis" sequence="1"/>
+    <menuitem id="menu_approval_hr_templates" name="HR Request Templates"
+              parent="axs_multi_approval.menu_approval_config" action="action_approval_hr_template_wizard" sequence="3"/>
+</odoo>
